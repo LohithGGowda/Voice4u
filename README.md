@@ -85,8 +85,9 @@ Our Git workflow uses a **protected branch model** to ensure stability and contr
 - `main`: Protected, only merges from `release` or `hotfix`.  
 - `develop`: Protected, merges only from `feature` branches via PRs.  
 - `feature/<name>`: Free to push, merge via PR to `develop`.  
-- `release/<version>`: Stabilizes code, merges into `main` and `develop`.  
+- `release/<version>`: Stabilizes code, merges into `main` and `develop`. 
+
 - `hotfix/<issue>`: Urgent fixes, merge to `main` and optionally `develop`.  
 - `contrib/<username>/<feature>`: External contributions via PRs to `develop` or feature branches.
 
-
+ <img width="1024" height="1536" alt="speechify-clone-repo-design-state-" src="https://github.com/user-attachments/assets/1de42c99-8ee5-4707-854b-dba83eebb1ea" />
